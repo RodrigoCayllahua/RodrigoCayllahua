@@ -1,4 +1,7 @@
-<img src="./portada-dyro.svg" width="100%" alt="Rodrigo Cayllahua, Ingeniería de Sistemas y desarrollo web. La letra o de Rodrigo se vuelve un orbe del que nace Dyro, un robot que conecta la nube, la base de datos y las tecnologías que uso">
+<picture>
+  <source media="(hover: none) and (pointer: coarse)" type="image/avif" srcset="https://raw.githubusercontent.com/RodrigoCayllahua/RodrigoCayllahua/main/portada-dyro-movil.avif">
+  <img src="./portada-dyro.svg" width="100%" alt="Rodrigo Cayllahua, Ingeniería de Sistemas y desarrollo web. La letra o de Rodrigo se vuelve un orbe del que nace Dyro, un robot que conecta la nube, la base de datos y las tecnologías que uso">
+</picture>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/rodrigo-cayllahua-575333458/"><img src="https://img.shields.io/badge/LinkedIn-2c4f9e?style=for-the-badge" alt="LinkedIn"></a>
