@@ -15,7 +15,29 @@ Me gusta partir de un problema real: ver cómo trabaja la gente hoy, en cuaderno
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
+
+### [Jaku](https://github.com/RodrigoCayllahua/jaku-web)
+
+Ayuda a decidir dónde ir, qué hacer y cuánto gastar en Huamanga. Tiene mapa, categorías y un panel para que los negocios registren su local.
+
+`Next.js` `TypeScript` `Supabase` `Leaflet`
+
+Código público.
+
+</td>
+<td width="33%" valign="top">
+
+### [Reservas para salón](https://github.com/RodrigoCayllahua/AnyColor-arquitSoft-02-Andy-Conde)
+
+Para cadenas con varias sedes. El reto principal es que dos clientas no tomen el mismo horario cuando reservan a la vez. Incluye un asistente de IA.
+
+`Next.js` `NestJS` `PostgreSQL` `Redis`
+
+Proyecto de Arquitectura de Software.
+
+</td>
+<td width="33%" valign="top">
 
 ### Ventas para salón
 
@@ -24,37 +46,6 @@ Sistema para el día a día de un salón de belleza, pensado para usarse desde u
 `React` `TypeScript` `Firebase`
 
 En uso. Código privado.
-
-</td>
-<td width="50%" valign="top">
-
-### [Reservas para salón](https://github.com/RodrigoCayllahua/AnyColor-arquitSoft-02-Andy-Conde)
-
-Para cadenas con varias sedes. El reto principal es que dos clientas no tomen el mismo horario cuando reservan a la vez. Incluye un asistente de IA y la arquitectura documentada.
-
-`Next.js` `NestJS` `PostgreSQL` `Redis`
-
-Proyecto de Arquitectura de Software.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [Jaku](https://github.com/RodrigoCayllahua/jaku-web)
-
-Ayuda a decidir dónde ir, qué hacer y cuánto gastar en Huamanga. Tiene mapa, categorías y un panel para que los negocios registren su local.
-
-`Next.js` `TypeScript` `Supabase` `Leaflet`
-
-</td>
-<td width="50%" valign="top">
-
-### [Retablo Vivo](https://github.com/RodrigoCayllahua/retablo-vivo)
-
-Apuntas la cámara a la tarjeta de un retablo ayacuchano y los personajes aparecen con música y narración. Funciona en el navegador, y cada comprador recibe un QR único.
-
-`JavaScript` `Node.js` `MindAR` `PostgreSQL`
 
 </td>
 </tr>
