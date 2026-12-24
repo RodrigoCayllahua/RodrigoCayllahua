@@ -1,8 +1,8 @@
-![Rodrigo Cayllahua, desarrollador web de Ayacucho, Perú](./perfil.svg)
+<img src="./portada-teclado.webp" width="100%" alt="Teclado en 3D con el nombre Rodrigo Cayllahua, desarrollador web, y los íconos de las tecnologías que usa">
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/rodrigo-cayllahua-575333458/"><img src="https://img.shields.io/badge/LinkedIn-1f74ff?style=for-the-badge" alt="LinkedIn"></a>
-  <a href="mailto:rodrigocayllahua.dev@gmail.com"><img src="https://img.shields.io/badge/Correo-e0243c?style=for-the-badge" alt="Correo"></a>
+  <a href="https://www.linkedin.com/in/rodrigo-cayllahua-575333458/"><img src="https://img.shields.io/badge/LinkedIn-9c1236?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:rodrigocayllahua.dev@gmail.com"><img src="https://img.shields.io/badge/Correo-2b2d35?style=for-the-badge" alt="Correo"></a>
 </p>
 
 ## Hola, soy Rodrigo
