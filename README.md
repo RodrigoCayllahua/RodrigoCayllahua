@@ -1,44 +1,49 @@
-<!--
-**TU_USUARIO_GITHUB/TU_USUARIO_GITHUB** es un repositorio ✨ especial ✨ porque su `README.md` aparece en tu perfil de GitHub.
--->
+![Rodrigo Cayllahua, desarrollador web de Ayacucho, Perú](./perfil.svg)
 
-![Chrome Dino](https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/4ff07986208593.5d9a654e92f36.gif)
+<p align="center">
+  <a href="https://www.linkedin.com/in/rodrigo-cayllahua-575333458/"><img src="https://img.shields.io/badge/LinkedIn-1f74ff?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:rodrigocayllahua.dev@gmail.com"><img src="https://img.shields.io/badge/Correo-e0243c?style=for-the-badge" alt="Correo"></a>
+</p>
 
-<h2 align="left">¡Hola! Soy <a href="https://www.linkedin.com/in/tu-usuario-linkedin" target="_blank" rel="noopener noreferrer">Andy Rodrigo Conde Cayllahua</a> <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" height="30" />
- 
-<a href="https://github.com/TU_USUARIO_GITHUB"><img align='right' src='https://raw.githubusercontent.com/UjwalKandi/UjwalKandi/changes-to-readme/svg/87202985-820dcb80-c2b6-11ea-9f56-7ec461c497c3.gif' width='150'></a></h2>
+## Hola, soy Rodrigo
 
-- 🎓 Estudiante / Graduado en Ingeniería de Sistemas / Informática
-- 💻 Desarrollador de Software apasioando por la tecnología
-- ⭐ Objetivo: Contribuir a proyectos de código abierto y seguir aprendiendo <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30">
-- ⚡ Me apasiona la programación, la resolución de problemas y la tecnología
+Estudio Ingeniería de Sistemas en la UNSCH, en Ayacucho, y desarrollo sistemas web para negocios. Uno de ellos lo usa a diario un salón de belleza en Lima para registrar sus ventas.
 
+Trabajo con asistentes de IA y reviso lo que proponen antes de publicar.
 
-#### Lenguajes y Herramientas 
+## Proyectos
+
+| Proyecto | Qué hace | Tecnología |
+|---|---|---|
+| **Ventas para salón** (código privado) | Ventas, caja, stock y puntos de clientas, desde una tablet | React, TypeScript, Firebase |
+| [**Jaku**](https://github.com/RodrigoCayllahua/jaku-web) | Muestra dónde ir, qué hacer y cuánto gastar en Huamanga, con mapa y panel para negocios | Next.js, TypeScript, Supabase |
+| [**Retablo Vivo**](https://github.com/RodrigoCayllahua/retablo-vivo) | Retablos ayacuchanos que cobran vida con realidad aumentada, música y narración | JavaScript, Node.js, MindAR, PostgreSQL |
+| [**Reservas para salón**](https://github.com/RodrigoCayllahua/AnyColor-arquitSoft-02-Andy-Conde) | Reservas en varias sedes, con un asistente de IA | Next.js, NestJS, PostgreSQL, Redis |
+
+También armo proyectos con Arduino: un robot apagafuegos y un electrocardiograma.
+
+## Lenguajes y herramientas
+
 <p>
-  <code><img height="25" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python"></code>
-  <code><img height="25" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git"></code>
-  <code><img height="25" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript"></code>
-  <code><img height="27" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java"></code>
-  <code><img height="25" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++"></code>
-  <code><img height="25" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5"></code>
-  <code><img height="25" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3"></code>
-  <code><img height="26" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="SQL"></code>
-  <code><img height="25" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="VS Code"></code>
+  <img height="34" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" title="TypeScript">&nbsp;
+  <img height="34" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript">&nbsp;
+  <img height="34" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" title="React">&nbsp;
+  <img height="34" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg" alt="Next.js" title="Next.js">&nbsp;
+  <img height="34" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" title="Node.js">&nbsp;
+  <img height="34" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-original.svg" alt="NestJS" title="NestJS">&nbsp;
+  <img height="34" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" title="PostgreSQL">&nbsp;
+  <img height="34" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/firebase/firebase-original.svg" alt="Firebase" title="Firebase">&nbsp;
+  <img height="34" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" title="Docker">&nbsp;
+  <img height="34" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" title="Python">&nbsp;
+  <img height="34" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" title="Java">&nbsp;
+  <img height="34" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" title="C++">&nbsp;
+  <img height="34" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/arduino/arduino-original.svg" alt="Arduino" title="Arduino">&nbsp;
+  <img height="34" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" title="Git">&nbsp;
 </p>
 
-<br />
+## Ahora
 
-[![Estadísticas de GitHub](https://github-readme-stats.vercel.app/api?username=TU_USUARIO_GITHUB&count_private=true&show_icons=true&theme=blue-green&hide_rank=false&include_all_commits=true)](https://github.com/TU_USUARIO_GITHUB?tab=repositories)&nbsp;&nbsp;[![Lenguajes más usados](https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO_GITHUB&layout=compact&langs_count=6&theme=blue-green)](https://github.com/TU_USUARIO_GITHUB)
-
-#### Redes y Contacto  
-<p align='left'>
-  <a href="https://www.linkedin.com/in/tu-usuario-linkedin" target="_blank"><img height="28" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn"></a>&nbsp;&nbsp;
-  <a href="https://github.com/TU_USUARIO_GITHUB" target="_blank"><img height="28" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="GitHub"></a>&nbsp;&nbsp;
-  <a href="mailto:tu-correo@ejemplo.com" target="_blank"><img height="28" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/gmail.svg" alt="Email"></a>
-</p>
-
-![Visitas al perfil](https://pageview.vercel.app/?github_user=TU_USUARIO_GITHUB)
-
------
-*Perfil de Andy Rodrigo Conde Cayllahua*
+- Preparo mi tesis: comparar herramientas que detectan inyección SQL.
+- Estoy aprendiendo arquitectura de software e inglés.
+- Quiero contribuir a proyectos de código abierto.
+- Busco prácticas o trabajo remoto.
